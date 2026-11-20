@@ -25,6 +25,7 @@
 - `░░░░░░░░░░  0/6 ` **[#418 Epic: sharing and workshops](https://github.com/flocko-motion/chatgamelab/issues/418)**
 - `░░░░░░░░░░  0/4 ` **[#419 Epic: languages](https://github.com/flocko-motion/chatgamelab/issues/419)**
 - `░░░░░░░░░░  0/3 ` **[#421 Epic: stats and discovery](https://github.com/flocko-motion/chatgamelab/issues/421)**
+- `░░░░░░░░░░  0/5 ` **[#424 Epic: Jugendschutz](https://github.com/flocko-motion/chatgamelab/issues/424)**
 
 ## Order
 
@@ -104,6 +105,13 @@ flowchart TB
     I379["<a href='https://github.com/flocko-motion/chatgamelab/issues/379' style='text-decoration:none;color:inherit'><b>#379</b></a> user stats<br/><small>🏷 discuss</small>"]:::blocked
     I239["<a href='https://github.com/flocko-motion/chatgamelab/issues/239' style='text-decoration:none;color:inherit'><b>#239</b></a> Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen.<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::blocked
   end
+  subgraph E424["<a href='https://github.com/flocko-motion/chatgamelab/issues/424' style='text-decoration:none;color:inherit'><b>#424</b></a> Epic: Jugendschutz — 0/5"]
+    I263["<a href='https://github.com/flocko-motion/chatgamelab/issues/263' style='text-decoration:none;color:inherit'><b>#263</b></a> Jugendschutz System + weitere Einschränkungen<br/><small>🏷 Feature CGL 1.1, discuss</small>"]:::ready
+    I338["<a href='https://github.com/flocko-motion/chatgamelab/issues/338' style='text-decoration:none;color:inherit'><b>#338</b></a> Jugendschutz: compose the rule from every level at session creation<br/><small>🏷 enhancement, discuss</small>"]:::ready
+    I264["<a href='https://github.com/flocko-motion/chatgamelab/issues/264' style='text-decoration:none;color:inherit'><b>#264</b></a> Textlänge anpassbar machen<br/><small>🏷 Feature CGL 1.1, discuss</small>"]:::ready
+    I250["<a href='https://github.com/flocko-motion/chatgamelab/issues/250' style='text-decoration:none;color:inherit'><b>#250</b></a> Jugendschutz Improvements<br/><small>👤 flocko-motion<br/>🏷 Important, discuss</small>"]:::ready
+    I284["<a href='https://github.com/flocko-motion/chatgamelab/issues/284' style='text-decoration:none;color:inherit'><b>#284</b></a> Improved Datenschutz/Jugendschutz<br/><small>🏷 discuss</small>"]:::ready
+  end
   I349 --> I350
   I350 --> I351
   I351 --> I343
@@ -178,8 +186,13 @@ flowchart TB
 37. [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — after epic #341 — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
 38. [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — after epic #341 — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
 39. [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats — after epic #341 — 🏷 discuss
+40. [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important, discuss
+41. [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1, discuss
+42. [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1, discuss
+43. [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
+44. [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
 
-## Backlog (17)
+## Backlog (12)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
@@ -191,13 +204,8 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
 - [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1, discuss
 - [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important, discuss
-- [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important, discuss
 - [#253](https://github.com/flocko-motion/chatgamelab/issues/253) Automatic registration of organisations — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
-- [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1, discuss
-- [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1, discuss
 - [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have, discuss
 - [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email — 🏷 discuss
-- [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
-- [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
 - [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
 
