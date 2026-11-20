@@ -1,4 +1,4 @@
-<!-- GENERATED: do not edit. Written by the roadmap Action from the issues; any edit here is overwritten. -->
+<!-- GENERATED: do not edit. Written by .github/workflows/roadmap.yml from the issues; any edit here is overwritten. -->
 
 > [!WARNING]
 > **Generated automatically — do not edit this page.** It is rebuilt from the issues after every change, and edits here are overwritten.
@@ -16,9 +16,10 @@
 
 ## Phases
 
-- **[v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)** `▓▓▓▓▓▓░░░░` 5/9
-- **[Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)** `░░░░░░░░░░` 0/7
-- **[Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)** `░░░░░░░░░░` 0/5
+- **[#197 Login](https://github.com/flocko-motion/chatgamelab/issues/197)** `▓▓▓▓▓▓▓▓▓▓` 1/1
+- **[#341 v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)** `▓▓▓▓▓▓░░░░` 5/9
+- **[#397 Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)** `░░░░░░░░░░` 0/7
+- **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)** `░░░░░░░░░░` 0/5
 
 ## Order
 
@@ -26,7 +27,10 @@ Top to bottom: what comes first. No scale, only order.
 
 ```mermaid
 flowchart TB
-  subgraph E341["v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
+  subgraph E197["#197 Login — 1/1"]
+    I200["<b>#200</b> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
+  end
+  subgraph E341["#341 v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
     I345["<b>#345</b> schemaf port 6a: layout"]:::done
     I346["<b>#346</b> schemaf port 6b: database"]:::done
     I347["<b>#347</b> schemaf port 6c: auth"]:::done
@@ -37,7 +41,7 @@ flowchart TB
     I342["<b>#342</b> Native session cookie replaces the play cookie"]:::done
     I343["<b>#343</b> Migration tool: move a v1 database into v2"]:::blocked
   end
-  subgraph E397["Epic: Adventure on real blocks — 0/7"]
+  subgraph E397["#397 Epic: Adventure on real blocks — 0/7"]
     I398["<b>#398</b> Adventure A: a ToolCall block for rephrase"]:::ready
     I399["<b>#399</b> Adventure B: a threaded conversation on the story model"]:::ready
     I400["<b>#400</b> Adventure C: Outline's structured result"]:::blocked
@@ -46,7 +50,7 @@ flowchart TB
     I403["<b>#403</b> Adventure F: narration"]:::ready
     I404["<b>#404</b> Adventure G: voice input"]:::blocked
   end
-  subgraph E406["Epic: guardrails for agent-written code — 0/5"]
+  subgraph E406["#406 Epic: guardrails for agent-written code — 0/5"]
     I344["<b>#344</b> Secure core: one place that decides what a caller may see and change"]:::blocked
     I405["<b>#405</b> Conformance tests: a protected suite the code follows, ratcheted in CI"]:::blocked
     I394["<b>#394</b> Agent guidance in docs/rules and docs/workflows; retire .windsurf"]:::ready
