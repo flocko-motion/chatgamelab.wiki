@@ -10,9 +10,9 @@
 
 - [#349](https://github.com/flocko-motion/chatgamelab/issues/349) schemaf port 6e: web app
 - [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
-- [#398](https://github.com/flocko-motion/chatgamelab/issues/398) Adventure A: a ToolCall block for rephrase
-- [#399](https://github.com/flocko-motion/chatgamelab/issues/399) Adventure B: a threaded conversation on the story model
-- [#401](https://github.com/flocko-motion/chatgamelab/issues/401) Adventure D: Adventure's prompts
+- [#394](https://github.com/flocko-motion/chatgamelab/issues/394) Agent guidance in docs/rules and docs/workflows; retire .windsurf
+- [#225](https://github.com/flocko-motion/chatgamelab/issues/225) Mistral Kosten — 👤 flocko-motion · 🏷 enhancement, Important, Feature CGL 1.1, discuss
+- [#236](https://github.com/flocko-motion/chatgamelab/issues/236) Kosten der Qualitätsstufen einschätzbar machen — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
 
 ## Phases
 
@@ -57,12 +57,12 @@ flowchart TB
     I348 ~~~ I395
   end
   subgraph E397["<a href='https://github.com/flocko-motion/chatgamelab/issues/397' style='text-decoration:none;color:inherit'><b>#397</b></a> Epic: Adventure on real blocks — 0/7"]
-    I398["<a href='https://github.com/flocko-motion/chatgamelab/issues/398' style='text-decoration:none;color:inherit'><b>#398</b></a> Adventure A: a ToolCall block for rephrase"]:::ready
-    I399["<a href='https://github.com/flocko-motion/chatgamelab/issues/399' style='text-decoration:none;color:inherit'><b>#399</b></a> Adventure B: a threaded conversation on the story model"]:::ready
+    I398["<a href='https://github.com/flocko-motion/chatgamelab/issues/398' style='text-decoration:none;color:inherit'><b>#398</b></a> Adventure A: a ToolCall block for rephrase"]:::blocked
+    I399["<a href='https://github.com/flocko-motion/chatgamelab/issues/399' style='text-decoration:none;color:inherit'><b>#399</b></a> Adventure B: a threaded conversation on the story model"]:::blocked
     I400["<a href='https://github.com/flocko-motion/chatgamelab/issues/400' style='text-decoration:none;color:inherit'><b>#400</b></a> Adventure C: Outline's structured result"]:::blocked
-    I401["<a href='https://github.com/flocko-motion/chatgamelab/issues/401' style='text-decoration:none;color:inherit'><b>#401</b></a> Adventure D: Adventure's prompts"]:::ready
+    I401["<a href='https://github.com/flocko-motion/chatgamelab/issues/401' style='text-decoration:none;color:inherit'><b>#401</b></a> Adventure D: Adventure's prompts"]:::blocked
     I402["<a href='https://github.com/flocko-motion/chatgamelab/issues/402' style='text-decoration:none;color:inherit'><b>#402</b></a> Adventure E: wiring the spec in, the world opens"]:::blocked
-    I403["<a href='https://github.com/flocko-motion/chatgamelab/issues/403' style='text-decoration:none;color:inherit'><b>#403</b></a> Adventure F: narration"]:::ready
+    I403["<a href='https://github.com/flocko-motion/chatgamelab/issues/403' style='text-decoration:none;color:inherit'><b>#403</b></a> Adventure F: narration"]:::blocked
     I404["<a href='https://github.com/flocko-motion/chatgamelab/issues/404' style='text-decoration:none;color:inherit'><b>#404</b></a> Adventure G: voice input"]:::blocked
   end
   subgraph E406["<a href='https://github.com/flocko-motion/chatgamelab/issues/406' style='text-decoration:none;color:inherit'><b>#406</b></a> Epic: guardrails for agent-written code — 0/5"]
@@ -100,9 +100,9 @@ flowchart TB
     I195["<a href='https://github.com/flocko-motion/chatgamelab/issues/195' style='text-decoration:none;color:inherit'><b>#195</b></a> Zweisprachigkeit<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
   end
   subgraph E421["<a href='https://github.com/flocko-motion/chatgamelab/issues/421' style='text-decoration:none;color:inherit'><b>#421</b></a> Epic: stats and discovery — 0/3"]
-    I237["<a href='https://github.com/flocko-motion/chatgamelab/issues/237' style='text-decoration:none;color:inherit'><b>#237</b></a> Statistiken verbessern<br/><small>👤 janosbrodbeck, flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
-    I379["<a href='https://github.com/flocko-motion/chatgamelab/issues/379' style='text-decoration:none;color:inherit'><b>#379</b></a> user stats<br/><small>🏷 discuss</small>"]:::ready
-    I239["<a href='https://github.com/flocko-motion/chatgamelab/issues/239' style='text-decoration:none;color:inherit'><b>#239</b></a> Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen.<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I237["<a href='https://github.com/flocko-motion/chatgamelab/issues/237' style='text-decoration:none;color:inherit'><b>#237</b></a> Statistiken verbessern<br/><small>👤 janosbrodbeck, flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::blocked
+    I379["<a href='https://github.com/flocko-motion/chatgamelab/issues/379' style='text-decoration:none;color:inherit'><b>#379</b></a> user stats<br/><small>🏷 discuss</small>"]:::blocked
+    I239["<a href='https://github.com/flocko-motion/chatgamelab/issues/239' style='text-decoration:none;color:inherit'><b>#239</b></a> Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen.<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::blocked
   end
   I349 --> I350
   I350 --> I351
@@ -117,6 +117,8 @@ flowchart TB
   I394 --> I392
   I349 --> I393
   I398 --> I407
+  E341 --> E397
+  E341 --> E421
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
@@ -126,7 +128,7 @@ flowchart TB
 
 - **Top to bottom is the order:** what has to happen first is higher up. There is no time scale; nothing is said about how long a step takes.
 - **An arrow** runs from an issue to one that waits for it (*blocked by* on GitHub). An issue starts only once everything pointing at it is done. Done issues leave the graph but keep their chain: if A blocks B, B is done and B blocks C, the arrow runs from A to C.
-- **A box** groups the issues of one epic; its title shows how many are done.
+- **A box** groups the issues of one epic; its title shows how many are done. An arrow between boxes means the lower epic waits for the upper one (*blocked by* between the epics): its issues count as blocked until that epic is done.
 - **Each card** shows the issue's number and title, then who is assigned (👤) and its labels (🏷).
 
 | Colour | Means |
@@ -142,13 +144,13 @@ flowchart TB
 3. [#351](https://github.com/flocko-motion/chatgamelab/issues/351) schemaf port 6g: deployment — after #350
 4. [#343](https://github.com/flocko-motion/chatgamelab/issues/343) Migration tool: move a v1 database into v2 — after #351
 5. [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
-6. [#398](https://github.com/flocko-motion/chatgamelab/issues/398) Adventure A: a ToolCall block for rephrase
-7. [#399](https://github.com/flocko-motion/chatgamelab/issues/399) Adventure B: a threaded conversation on the story model
-8. [#400](https://github.com/flocko-motion/chatgamelab/issues/400) Adventure C: Outline's structured result — after #399
-9. [#401](https://github.com/flocko-motion/chatgamelab/issues/401) Adventure D: Adventure's prompts
-10. [#402](https://github.com/flocko-motion/chatgamelab/issues/402) Adventure E: wiring the spec in, the world opens — after #398, #400, #401
-11. [#403](https://github.com/flocko-motion/chatgamelab/issues/403) Adventure F: narration
-12. [#404](https://github.com/flocko-motion/chatgamelab/issues/404) Adventure G: voice input — after #398
+6. [#398](https://github.com/flocko-motion/chatgamelab/issues/398) Adventure A: a ToolCall block for rephrase — after epic #341
+7. [#399](https://github.com/flocko-motion/chatgamelab/issues/399) Adventure B: a threaded conversation on the story model — after epic #341
+8. [#400](https://github.com/flocko-motion/chatgamelab/issues/400) Adventure C: Outline's structured result — after #399, epic #341
+9. [#401](https://github.com/flocko-motion/chatgamelab/issues/401) Adventure D: Adventure's prompts — after epic #341
+10. [#402](https://github.com/flocko-motion/chatgamelab/issues/402) Adventure E: wiring the spec in, the world opens — after #398, #400, #401, epic #341
+11. [#403](https://github.com/flocko-motion/chatgamelab/issues/403) Adventure F: narration — after epic #341
+12. [#404](https://github.com/flocko-motion/chatgamelab/issues/404) Adventure G: voice input — after #398, epic #341
 13. [#344](https://github.com/flocko-motion/chatgamelab/issues/344) Secure core: one place that decides what a caller may see and change — after #350
 14. [#393](https://github.com/flocko-motion/chatgamelab/issues/393) Lists in the web app: headless list objects from the API layer, tables on top — after #349
 15. [#394](https://github.com/flocko-motion/chatgamelab/issues/394) Agent guidance in docs/rules and docs/workflows; retire .windsurf
@@ -173,9 +175,9 @@ flowchart TB
 34. [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
 35. [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
 36. [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English — after #398
-37. [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
-38. [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
-39. [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats — 🏷 discuss
+37. [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — after epic #341 — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
+38. [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — after epic #341 — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
+39. [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats — after epic #341 — 🏷 discuss
 
 ## Backlog (17)
 
