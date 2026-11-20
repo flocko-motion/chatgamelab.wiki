@@ -47,14 +47,13 @@ flowchart TB
   E417["<a href='https://github.com/flocko-motion/chatgamelab/issues/417' style='text-decoration:none;color:inherit'><b>#417</b></a> Epic: engine model compatibility<br/><small>0/3 done</small>"]:::ready
   E418["<a href='https://github.com/flocko-motion/chatgamelab/issues/418' style='text-decoration:none;color:inherit'><b>#418</b></a> Epic: sharing and workshops<br/><small>0/6 done</small>"]:::ready
   E419["<a href='https://github.com/flocko-motion/chatgamelab/issues/419' style='text-decoration:none;color:inherit'><b>#419</b></a> Epic: languages<br/><small>0/4 done</small>"]:::ready
-  E421["<a href='https://github.com/flocko-motion/chatgamelab/issues/421' style='text-decoration:none;color:inherit'><b>#421</b></a> Epic: stats and discovery<br/><small>0/3 done</small>"]:::blocked
+  E421["<a href='https://github.com/flocko-motion/chatgamelab/issues/421' style='text-decoration:none;color:inherit'><b>#421</b></a> Epic: stats and discovery<br/><small>0/3 done</small>"]:::ready
   E424["<a href='https://github.com/flocko-motion/chatgamelab/issues/424' style='text-decoration:none;color:inherit'><b>#424</b></a> Epic: Jugendschutz<br/><small>0/5 done</small>"]:::ready
   E425["<a href='https://github.com/flocko-motion/chatgamelab/issues/425' style='text-decoration:none;color:inherit'><b>#425</b></a> Epic: identity and admin<br/><small>0/2 done</small>"]:::ready
   E426["<a href='https://github.com/flocko-motion/chatgamelab/issues/426' style='text-decoration:none;color:inherit'><b>#426</b></a> Epic: help and texts<br/><small>0/4 done</small>"]:::ready
   E427["<a href='https://github.com/flocko-motion/chatgamelab/issues/427' style='text-decoration:none;color:inherit'><b>#427</b></a> Epic: game creation and play<br/><small>0/4 done</small>"]:::ready
   E428["<a href='https://github.com/flocko-motion/chatgamelab/issues/428' style='text-decoration:none;color:inherit'><b>#428</b></a> Epic: community<br/><small>0/2 done</small>"]:::ready
   E341 --> E397
-  E341 --> E421
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
@@ -212,13 +211,11 @@ flowchart TB
 
 ### [#421](https://github.com/flocko-motion/chatgamelab/issues/421) Epic: stats and discovery — 0/3
 
-Waits for epic [#341](https://github.com/flocko-motion/chatgamelab/issues/341).
-
 ```mermaid
 flowchart TB
-  I237["<a href='https://github.com/flocko-motion/chatgamelab/issues/237' style='text-decoration:none;color:inherit'><b>#237</b></a> Statistiken verbessern<br/><small>👤 janosbrodbeck, flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::blocked
-  I379["<a href='https://github.com/flocko-motion/chatgamelab/issues/379' style='text-decoration:none;color:inherit'><b>#379</b></a> user stats<br/><small>🏷 discuss</small>"]:::blocked
-  I239["<a href='https://github.com/flocko-motion/chatgamelab/issues/239' style='text-decoration:none;color:inherit'><b>#239</b></a> Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen.<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::blocked
+  I237["<a href='https://github.com/flocko-motion/chatgamelab/issues/237' style='text-decoration:none;color:inherit'><b>#237</b></a> Statistiken verbessern<br/><small>👤 janosbrodbeck, flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+  I379["<a href='https://github.com/flocko-motion/chatgamelab/issues/379' style='text-decoration:none;color:inherit'><b>#379</b></a> user stats<br/><small>🏷 discuss</small>"]:::ready
+  I239["<a href='https://github.com/flocko-motion/chatgamelab/issues/239' style='text-decoration:none;color:inherit'><b>#239</b></a> Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen.<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
@@ -344,9 +341,9 @@ flowchart TB
 34. [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
 35. [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
 36. [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English — after #398
-37. [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — after epic #341 — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
-38. [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — after epic #341 — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
-39. [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats — after epic #341 — 🏷 discuss
+37. [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
+38. [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
+39. [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats — 🏷 discuss
 40. [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important, discuss
 41. [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1, discuss
 42. [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1, discuss
