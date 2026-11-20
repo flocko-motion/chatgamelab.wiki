@@ -111,3 +111,64 @@ flowchart TB
 15. [#392](https://github.com/flocko-motion/chatgamelab/issues/392) Review helper: check a branch against the repo's judgement rules, one rule at a time — after #394
 16. [#405](https://github.com/flocko-motion/chatgamelab/issues/405) Conformance tests: a protected suite the code follows, ratcheted in CI — after #350
 
+## Backlog (56)
+
+Open issues in no open epic: to sort into an epic, prioritise or close.
+
+- [#28](https://github.com/flocko-motion/chatgamelab/issues/28) Results of Games can be saved to a list — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
+- [#190](https://github.com/flocko-motion/chatgamelab/issues/190) View and Copy linked game — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1
+- [#193](https://github.com/flocko-motion/chatgamelab/issues/193) "Game Not Found" Error — 👤 janosbrodbeck · 🏷 bug
+- [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1
+- [#195](https://github.com/flocko-motion/chatgamelab/issues/195) Zweisprachigkeit — 🏷 enhancement, Feature CGL 1.1
+- [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted
+- [#202](https://github.com/flocko-motion/chatgamelab/issues/202) Workshopspiele Teilen — 👤 janosbrodbeck · 🏷 enhancement
+- [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question
+- [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have
+- [#218](https://github.com/flocko-motion/chatgamelab/issues/218) Auch ohne Api Sharelinks erstellen können — 👤 janosbrodbeck, flocko-motion · 🏷 Nice to have
+- [#221](https://github.com/flocko-motion/chatgamelab/issues/221) Frontend Anpassungen und Fehler — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
+- [#222](https://github.com/flocko-motion/chatgamelab/issues/222) KI Fehler und Image Generation Failed Fehler bei Mistral — 👤 janosbrodbeck, flocko-motion · 🏷 bug
+- [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
+- [#224](https://github.com/flocko-motion/chatgamelab/issues/224) Gast Nutzer bekommt auf dev Fehlermeldungen beim Spielen — 👤 TausendMedien, flocko-motion · 🏷 bug
+- [#225](https://github.com/flocko-motion/chatgamelab/issues/225) Mistral Kosten — 👤 flocko-motion · 🏷 enhancement, Important, Feature CGL 1.1
+- [#236](https://github.com/flocko-motion/chatgamelab/issues/236) Kosten der Qualitätsstufen einschätzbar machen — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
+- [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1
+- [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
+- [#240](https://github.com/flocko-motion/chatgamelab/issues/240) Einfacheres Umschalten zwischen den verfügbaren Modellen — 🏷 enhancement, Feature CGL 1.1
+- [#241](https://github.com/flocko-motion/chatgamelab/issues/241) Rate Limits / Budget Caps — 🏷 enhancement, Feature CGL 1.1
+- [#244](https://github.com/flocko-motion/chatgamelab/issues/244) Antworten werden nicht immer verstanden — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
+- [#246](https://github.com/flocko-motion/chatgamelab/issues/246) Alle Workshopspiele verschwunden und wieder da — 👤 janosbrodbeck · 🏷 bug
+- [#247](https://github.com/flocko-motion/chatgamelab/issues/247) Workshop Anmeldung und Weiterarbeit erleichtern — 🏷 enhancement, Feature CGL 1.1
+- [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1
+- [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important
+- [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important
+- [#252](https://github.com/flocko-motion/chatgamelab/issues/252) Meist/wenigsgespielt Sortierung funktioniert nicht — 👤 janosbrodbeck · 🏷 bug
+- [#253](https://github.com/flocko-motion/chatgamelab/issues/253) Automatic registration of organisations — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
+- [#254](https://github.com/flocko-motion/chatgamelab/issues/254) stale cookie -> broken website — 👤 janosbrodbeck · 🏷 bug
+- [#255](https://github.com/flocko-motion/chatgamelab/issues/255) invalid state for user ulrich tausend admin
+- [#258](https://github.com/flocko-motion/chatgamelab/issues/258) Mistral schickt  *SternchenMarkierungen* — 👤 janosbrodbeck, flocko-motion · 🏷 Nice to have, Feature CGL 1.1
+- [#261](https://github.com/flocko-motion/chatgamelab/issues/261) QR-Code bei Share /Workshop Links erzeugen/ anzeigen — 🏷 Nice to have, Feature CGL 1.1
+- [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1
+- [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1
+- [#268](https://github.com/flocko-motion/chatgamelab/issues/268) Mehrere temporäre Fehler beim Spielen — 👤 flocko-motion · 🏷 bug
+- [#269](https://github.com/flocko-motion/chatgamelab/issues/269) Mistral Fehler "image_generation rate limit reached." und weitere — 👤 flocko-motion · 🏷 bug
+- [#271](https://github.com/flocko-motion/chatgamelab/issues/271) Scrollbalken unsichtbar — 👤 janosbrodbeck · 🏷 Nice to have
+- [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have
+- [#274](https://github.com/flocko-motion/chatgamelab/issues/274) In den Workshopeinstellungen "auto vorlesen" aktivieren können. — 👤 TausendMedien · 🏷 Nice to have
+- [#275](https://github.com/flocko-motion/chatgamelab/issues/275) Globaler "Freier API-Schlüssel zum Teilen" — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
+- [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email
+- [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz
+- [#288](https://github.com/flocko-motion/chatgamelab/issues/288) Trace: 260829113719 Progress: 1/6 : Spielsitzung konnte nicht gestartet werden. — 👤 flocko-motion · 🏷 bug
+- [#308](https://github.com/flocko-motion/chatgamelab/issues/308) Test: Öffentliche Workshop-Seite und kurze Einladungslinks — 👤 TausendMedien
+- [#318](https://github.com/flocko-motion/chatgamelab/issues/318) Organisations-Einstellungen vervollständigen und anzeigen, welcher Key und welche Stufe für einen Nutzer gelten — 👤 flocko-motion · 🏷 Relevanz v2.x
+- [#336](https://github.com/flocko-motion/chatgamelab/issues/336) Engine v2: IONOS AI Model Hub as a European platform for text and images — 🏷 enhancement
+- [#337](https://github.com/flocko-motion/chatgamelab/issues/337) Engine v2: key shares with caveats, and a bag of shares to choose from — 🏷 enhancement
+- [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement
+- [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
+- [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
+- [#370](https://github.com/flocko-motion/chatgamelab/issues/370) OpenAI Modelle werden abgeschaltet — 👤 flocko-motion · 🏷 Relevanz v2.x
+- [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats
+- [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
+- [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
+- [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English
+- [#409](https://github.com/flocko-motion/chatgamelab/issues/409) Roadmap (prototype)
+
