@@ -111,7 +111,7 @@ flowchart TB
 15. [#392](https://github.com/flocko-motion/chatgamelab/issues/392) Review helper: check a branch against the repo's judgement rules, one rule at a time — after #394
 16. [#405](https://github.com/flocko-motion/chatgamelab/issues/405) Conformance tests: a protected suite the code follows, ratcheted in CI — after #350
 
-## Backlog (56)
+## Backlog (55)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
@@ -170,5 +170,4 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
 - [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
 - [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English
-- [#409](https://github.com/flocko-motion/chatgamelab/issues/409) Roadmap (prototype)
 
