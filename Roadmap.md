@@ -23,6 +23,7 @@
 - `░░░░░░░░░░  0/6 ` **[#416 Epic: costs and models](https://github.com/flocko-motion/chatgamelab/issues/416)**
 - `░░░░░░░░░░  0/3 ` **[#417 Epic: engine model compatibility](https://github.com/flocko-motion/chatgamelab/issues/417)**
 - `░░░░░░░░░░  0/6 ` **[#418 Epic: sharing and workshops](https://github.com/flocko-motion/chatgamelab/issues/418)**
+- `░░░░░░░░░░  0/4 ` **[#419 Epic: languages](https://github.com/flocko-motion/chatgamelab/issues/419)**
 
 ## Order
 
@@ -86,6 +87,12 @@ flowchart TB
     I274["<a href='https://github.com/flocko-motion/chatgamelab/issues/274' style='text-decoration:none;color:inherit'><b>#274</b></a> In den Workshopeinstellungen 'auto vorlesen' aktivieren können.<br/><small>👤 TausendMedien<br/>🏷 Nice to have, discuss</small>"]:::ready
     I308["<a href='https://github.com/flocko-motion/chatgamelab/issues/308' style='text-decoration:none;color:inherit'><b>#308</b></a> Test: Öffentliche Workshop-Seite und kurze Einladungslinks<br/><small>👤 TausendMedien<br/>🏷 discuss</small>"]:::ready
   end
+  subgraph E419["<a href='https://github.com/flocko-motion/chatgamelab/issues/419' style='text-decoration:none;color:inherit'><b>#419</b></a> Epic: languages — 0/4"]
+    I339["<a href='https://github.com/flocko-motion/chatgamelab/issues/339' style='text-decoration:none;color:inherit'><b>#339</b></a> Engine v2: translate a game into the player's language at session creation<br/><small>🏷 enhancement</small>"]:::ready
+    I407["<a href='https://github.com/flocko-motion/chatgamelab/issues/407' style='text-decoration:none;color:inherit'><b>#407</b></a> Playback-engine: no hardcoded English"]:::blocked
+    I396["<a href='https://github.com/flocko-motion/chatgamelab/issues/396' style='text-decoration:none;color:inherit'><b>#396</b></a> Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout"]:::ready
+    I195["<a href='https://github.com/flocko-motion/chatgamelab/issues/195' style='text-decoration:none;color:inherit'><b>#195</b></a> Zweisprachigkeit<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+  end
   I349 --> I350
   I350 --> I351
   I351 --> I343
@@ -98,6 +105,7 @@ flowchart TB
   I350 --> I405
   I394 --> I392
   I349 --> I393
+  I398 --> I407
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
@@ -149,15 +157,18 @@ flowchart TB
 29. [#261](https://github.com/flocko-motion/chatgamelab/issues/261) QR-Code bei Share /Workshop Links erzeugen/ anzeigen — 🏷 Nice to have, Feature CGL 1.1, discuss
 30. [#274](https://github.com/flocko-motion/chatgamelab/issues/274) In den Workshopeinstellungen "auto vorlesen" aktivieren können. — 👤 TausendMedien · 🏷 Nice to have, discuss
 31. [#308](https://github.com/flocko-motion/chatgamelab/issues/308) Test: Öffentliche Workshop-Seite und kurze Einladungslinks — 👤 TausendMedien · 🏷 discuss
+32. [#195](https://github.com/flocko-motion/chatgamelab/issues/195) Zweisprachigkeit — 🏷 enhancement, Feature CGL 1.1, discuss
+33. [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
+34. [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
+35. [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English — after #398
 
-## Backlog (39)
+## Backlog (35)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#28](https://github.com/flocko-motion/chatgamelab/issues/28) Results of Games can be saved to a list — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
 - [#193](https://github.com/flocko-motion/chatgamelab/issues/193) "Game Not Found" Error — 👤 janosbrodbeck · 🏷 bug
 - [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1
-- [#195](https://github.com/flocko-motion/chatgamelab/issues/195) Zweisprachigkeit — 🏷 enhancement, Feature CGL 1.1
 - [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted
 - [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question
 - [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have
@@ -187,10 +198,7 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
 - [#288](https://github.com/flocko-motion/chatgamelab/issues/288) Trace: 260829113719 Progress: 1/6 : Spielsitzung konnte nicht gestartet werden. — 👤 flocko-motion · 🏷 bug
 - [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
-- [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
 - [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
 - [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats
 - [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
-- [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
-- [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English
 
