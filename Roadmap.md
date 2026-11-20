@@ -362,10 +362,9 @@ flowchart TB
 55. [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question, discuss
 56. [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have, discuss
 
-## Backlog (2)
+## Backlog (1)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#431](https://github.com/flocko-motion/chatgamelab/issues/431) Engine routes as typed endpoints in OpenAPI
-- [#432](https://github.com/flocko-motion/chatgamelab/issues/432) Milestone: v2 infrastructure ready
 
