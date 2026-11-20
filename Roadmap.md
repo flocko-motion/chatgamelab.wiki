@@ -22,6 +22,7 @@
 - `░░░░░░░░░░  0/5 ` **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)**
 - `░░░░░░░░░░  0/6 ` **[#416 Epic: costs and models](https://github.com/flocko-motion/chatgamelab/issues/416)**
 - `░░░░░░░░░░  0/3 ` **[#417 Epic: engine model compatibility](https://github.com/flocko-motion/chatgamelab/issues/417)**
+- `░░░░░░░░░░  0/6 ` **[#418 Epic: sharing and workshops](https://github.com/flocko-motion/chatgamelab/issues/418)**
 
 ## Order
 
@@ -76,6 +77,14 @@ flowchart TB
     I370["<a href='https://github.com/flocko-motion/chatgamelab/issues/370' style='text-decoration:none;color:inherit'><b>#370</b></a> OpenAI Modelle werden abgeschaltet<br/><small>👤 flocko-motion<br/>🏷 Relevanz v2.x</small>"]:::ready
     I336["<a href='https://github.com/flocko-motion/chatgamelab/issues/336' style='text-decoration:none;color:inherit'><b>#336</b></a> Engine v2: IONOS AI Model Hub as a European platform for text and images<br/><small>🏷 enhancement</small>"]:::ready
     I337["<a href='https://github.com/flocko-motion/chatgamelab/issues/337' style='text-decoration:none;color:inherit'><b>#337</b></a> Engine v2: key shares with caveats, and a bag of shares to choose from<br/><small>🏷 enhancement</small>"]:::ready
+  end
+  subgraph E418["<a href='https://github.com/flocko-motion/chatgamelab/issues/418' style='text-decoration:none;color:inherit'><b>#418</b></a> Epic: sharing and workshops — 0/6"]
+    I190["<a href='https://github.com/flocko-motion/chatgamelab/issues/190' style='text-decoration:none;color:inherit'><b>#190</b></a> View and Copy linked game<br/><small>👤 janosbrodbeck, flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I202["<a href='https://github.com/flocko-motion/chatgamelab/issues/202' style='text-decoration:none;color:inherit'><b>#202</b></a> Workshopspiele Teilen<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, discuss</small>"]:::ready
+    I247["<a href='https://github.com/flocko-motion/chatgamelab/issues/247' style='text-decoration:none;color:inherit'><b>#247</b></a> Workshop Anmeldung und Weiterarbeit erleichtern<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I261["<a href='https://github.com/flocko-motion/chatgamelab/issues/261' style='text-decoration:none;color:inherit'><b>#261</b></a> QR-Code bei Share /Workshop Links erzeugen/ anzeigen<br/><small>🏷 Nice to have, Feature CGL 1.1, discuss</small>"]:::ready
+    I274["<a href='https://github.com/flocko-motion/chatgamelab/issues/274' style='text-decoration:none;color:inherit'><b>#274</b></a> In den Workshopeinstellungen 'auto vorlesen' aktivieren können.<br/><small>👤 TausendMedien<br/>🏷 Nice to have, discuss</small>"]:::ready
+    I308["<a href='https://github.com/flocko-motion/chatgamelab/issues/308' style='text-decoration:none;color:inherit'><b>#308</b></a> Test: Öffentliche Workshop-Seite und kurze Einladungslinks<br/><small>👤 TausendMedien<br/>🏷 discuss</small>"]:::ready
   end
   I349 --> I350
   I350 --> I351
@@ -134,21 +143,24 @@ flowchart TB
 23. [#336](https://github.com/flocko-motion/chatgamelab/issues/336) Engine v2: IONOS AI Model Hub as a European platform for text and images — 🏷 enhancement
 24. [#337](https://github.com/flocko-motion/chatgamelab/issues/337) Engine v2: key shares with caveats, and a bag of shares to choose from — 🏷 enhancement
 25. [#370](https://github.com/flocko-motion/chatgamelab/issues/370) OpenAI Modelle werden abgeschaltet — 👤 flocko-motion · 🏷 Relevanz v2.x
+26. [#190](https://github.com/flocko-motion/chatgamelab/issues/190) View and Copy linked game — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
+27. [#202](https://github.com/flocko-motion/chatgamelab/issues/202) Workshopspiele Teilen — 👤 janosbrodbeck · 🏷 enhancement, discuss
+28. [#247](https://github.com/flocko-motion/chatgamelab/issues/247) Workshop Anmeldung und Weiterarbeit erleichtern — 🏷 enhancement, Feature CGL 1.1, discuss
+29. [#261](https://github.com/flocko-motion/chatgamelab/issues/261) QR-Code bei Share /Workshop Links erzeugen/ anzeigen — 🏷 Nice to have, Feature CGL 1.1, discuss
+30. [#274](https://github.com/flocko-motion/chatgamelab/issues/274) In den Workshopeinstellungen "auto vorlesen" aktivieren können. — 👤 TausendMedien · 🏷 Nice to have, discuss
+31. [#308](https://github.com/flocko-motion/chatgamelab/issues/308) Test: Öffentliche Workshop-Seite und kurze Einladungslinks — 👤 TausendMedien · 🏷 discuss
 
-## Backlog (46)
+## Backlog (39)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#28](https://github.com/flocko-motion/chatgamelab/issues/28) Results of Games can be saved to a list — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
-- [#190](https://github.com/flocko-motion/chatgamelab/issues/190) View and Copy linked game — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#193](https://github.com/flocko-motion/chatgamelab/issues/193) "Game Not Found" Error — 👤 janosbrodbeck · 🏷 bug
 - [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1
 - [#195](https://github.com/flocko-motion/chatgamelab/issues/195) Zweisprachigkeit — 🏷 enhancement, Feature CGL 1.1
 - [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted
-- [#202](https://github.com/flocko-motion/chatgamelab/issues/202) Workshopspiele Teilen — 👤 janosbrodbeck · 🏷 enhancement
 - [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question
 - [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have
-- [#218](https://github.com/flocko-motion/chatgamelab/issues/218) Auch ohne Api Sharelinks erstellen können — 👤 janosbrodbeck, flocko-motion · 🏷 Nice to have
 - [#221](https://github.com/flocko-motion/chatgamelab/issues/221) Frontend Anpassungen und Fehler — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
 - [#222](https://github.com/flocko-motion/chatgamelab/issues/222) KI Fehler und Image Generation Failed Fehler bei Mistral — 👤 janosbrodbeck, flocko-motion · 🏷 bug
 - [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
@@ -157,7 +169,6 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
 - [#244](https://github.com/flocko-motion/chatgamelab/issues/244) Antworten werden nicht immer verstanden — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#246](https://github.com/flocko-motion/chatgamelab/issues/246) Alle Workshopspiele verschwunden und wieder da — 👤 janosbrodbeck · 🏷 bug
-- [#247](https://github.com/flocko-motion/chatgamelab/issues/247) Workshop Anmeldung und Weiterarbeit erleichtern — 🏷 enhancement, Feature CGL 1.1
 - [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1
 - [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important
 - [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important, discuss
@@ -166,18 +177,15 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#254](https://github.com/flocko-motion/chatgamelab/issues/254) stale cookie -> broken website — 👤 janosbrodbeck · 🏷 bug
 - [#255](https://github.com/flocko-motion/chatgamelab/issues/255) invalid state for user ulrich tausend admin
 - [#258](https://github.com/flocko-motion/chatgamelab/issues/258) Mistral schickt  *SternchenMarkierungen* — 👤 janosbrodbeck, flocko-motion · 🏷 Nice to have, Feature CGL 1.1
-- [#261](https://github.com/flocko-motion/chatgamelab/issues/261) QR-Code bei Share /Workshop Links erzeugen/ anzeigen — 🏷 Nice to have, Feature CGL 1.1
 - [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1, discuss
 - [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1
 - [#268](https://github.com/flocko-motion/chatgamelab/issues/268) Mehrere temporäre Fehler beim Spielen — 👤 flocko-motion · 🏷 bug
 - [#269](https://github.com/flocko-motion/chatgamelab/issues/269) Mistral Fehler "image_generation rate limit reached." und weitere — 👤 flocko-motion · 🏷 bug
 - [#271](https://github.com/flocko-motion/chatgamelab/issues/271) Scrollbalken unsichtbar — 👤 janosbrodbeck · 🏷 Nice to have
 - [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have
-- [#274](https://github.com/flocko-motion/chatgamelab/issues/274) In den Workshopeinstellungen "auto vorlesen" aktivieren können. — 👤 TausendMedien · 🏷 Nice to have
 - [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email
 - [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
 - [#288](https://github.com/flocko-motion/chatgamelab/issues/288) Trace: 260829113719 Progress: 1/6 : Spielsitzung konnte nicht gestartet werden. — 👤 flocko-motion · 🏷 bug
-- [#308](https://github.com/flocko-motion/chatgamelab/issues/308) Test: Öffentliche Workshop-Seite und kurze Einladungslinks — 👤 TausendMedien
 - [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
 - [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
 - [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
