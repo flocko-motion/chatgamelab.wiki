@@ -28,39 +28,39 @@ Top to bottom: what comes first. No scale, only order.
 ```mermaid
 flowchart TB
   subgraph E197["#197 Login — 1/1"]
-    I200["<a href='https://github.com/flocko-motion/chatgamelab/issues/200'><b>#200</b></a> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
+    I200["<a href='https://github.com/flocko-motion/chatgamelab/issues/200' style='text-decoration:none;color:inherit'><b>#200</b></a> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
   end
   subgraph E341["#341 v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
-    I345["<a href='https://github.com/flocko-motion/chatgamelab/issues/345'><b>#345</b></a> schemaf port 6a: layout"]:::done
-    I346["<a href='https://github.com/flocko-motion/chatgamelab/issues/346'><b>#346</b></a> schemaf port 6b: database"]:::done
-    I347["<a href='https://github.com/flocko-motion/chatgamelab/issues/347'><b>#347</b></a> schemaf port 6c: auth"]:::done
-    I342["<a href='https://github.com/flocko-motion/chatgamelab/issues/342'><b>#342</b></a> Native session cookie replaces the play cookie"]:::done
-    I348["<a href='https://github.com/flocko-motion/chatgamelab/issues/348'><b>#348</b></a> schemaf port 6d: endpoints"]:::done
-    I349["<a href='https://github.com/flocko-motion/chatgamelab/issues/349'><b>#349</b></a> schemaf port 6e: web app"]:::ready
-    I350["<a href='https://github.com/flocko-motion/chatgamelab/issues/350'><b>#350</b></a> schemaf port 6f: tests"]:::blocked
-    I351["<a href='https://github.com/flocko-motion/chatgamelab/issues/351'><b>#351</b></a> schemaf port 6g: deployment"]:::blocked
-    I343["<a href='https://github.com/flocko-motion/chatgamelab/issues/343'><b>#343</b></a> Migration tool: move a v1 database into v2"]:::blocked
-    I345 ~~~ I349
+    I345["<a href='https://github.com/flocko-motion/chatgamelab/issues/345' style='text-decoration:none;color:inherit'><b>#345</b></a> schemaf port 6a: layout"]:::done
+    I346["<a href='https://github.com/flocko-motion/chatgamelab/issues/346' style='text-decoration:none;color:inherit'><b>#346</b></a> schemaf port 6b: database"]:::done
+    I347["<a href='https://github.com/flocko-motion/chatgamelab/issues/347' style='text-decoration:none;color:inherit'><b>#347</b></a> schemaf port 6c: auth"]:::done
+    I342["<a href='https://github.com/flocko-motion/chatgamelab/issues/342' style='text-decoration:none;color:inherit'><b>#342</b></a> Native session cookie replaces the play cookie"]:::done
+    I348["<a href='https://github.com/flocko-motion/chatgamelab/issues/348' style='text-decoration:none;color:inherit'><b>#348</b></a> schemaf port 6d: endpoints"]:::done
+    I349["<a href='https://github.com/flocko-motion/chatgamelab/issues/349' style='text-decoration:none;color:inherit'><b>#349</b></a> schemaf port 6e: web app"]:::ready
+    I350["<a href='https://github.com/flocko-motion/chatgamelab/issues/350' style='text-decoration:none;color:inherit'><b>#350</b></a> schemaf port 6f: tests"]:::blocked
+    I351["<a href='https://github.com/flocko-motion/chatgamelab/issues/351' style='text-decoration:none;color:inherit'><b>#351</b></a> schemaf port 6g: deployment"]:::blocked
+    I343["<a href='https://github.com/flocko-motion/chatgamelab/issues/343' style='text-decoration:none;color:inherit'><b>#343</b></a> Migration tool: move a v1 database into v2"]:::blocked
+    I345 ~~~ I348
     I346 ~~~ I349
     I347 ~~~ I349
     I342 ~~~ I349
     I348 ~~~ I349
   end
   subgraph E397["#397 Epic: Adventure on real blocks — 0/7"]
-    I398["<a href='https://github.com/flocko-motion/chatgamelab/issues/398'><b>#398</b></a> Adventure A: a ToolCall block for rephrase"]:::ready
-    I399["<a href='https://github.com/flocko-motion/chatgamelab/issues/399'><b>#399</b></a> Adventure B: a threaded conversation on the story model"]:::ready
-    I400["<a href='https://github.com/flocko-motion/chatgamelab/issues/400'><b>#400</b></a> Adventure C: Outline's structured result"]:::blocked
-    I401["<a href='https://github.com/flocko-motion/chatgamelab/issues/401'><b>#401</b></a> Adventure D: Adventure's prompts"]:::ready
-    I402["<a href='https://github.com/flocko-motion/chatgamelab/issues/402'><b>#402</b></a> Adventure E: wiring the spec in, the world opens"]:::blocked
-    I403["<a href='https://github.com/flocko-motion/chatgamelab/issues/403'><b>#403</b></a> Adventure F: narration"]:::ready
-    I404["<a href='https://github.com/flocko-motion/chatgamelab/issues/404'><b>#404</b></a> Adventure G: voice input"]:::blocked
+    I398["<a href='https://github.com/flocko-motion/chatgamelab/issues/398' style='text-decoration:none;color:inherit'><b>#398</b></a> Adventure A: a ToolCall block for rephrase"]:::ready
+    I399["<a href='https://github.com/flocko-motion/chatgamelab/issues/399' style='text-decoration:none;color:inherit'><b>#399</b></a> Adventure B: a threaded conversation on the story model"]:::ready
+    I400["<a href='https://github.com/flocko-motion/chatgamelab/issues/400' style='text-decoration:none;color:inherit'><b>#400</b></a> Adventure C: Outline's structured result"]:::blocked
+    I401["<a href='https://github.com/flocko-motion/chatgamelab/issues/401' style='text-decoration:none;color:inherit'><b>#401</b></a> Adventure D: Adventure's prompts"]:::ready
+    I402["<a href='https://github.com/flocko-motion/chatgamelab/issues/402' style='text-decoration:none;color:inherit'><b>#402</b></a> Adventure E: wiring the spec in, the world opens"]:::blocked
+    I403["<a href='https://github.com/flocko-motion/chatgamelab/issues/403' style='text-decoration:none;color:inherit'><b>#403</b></a> Adventure F: narration"]:::ready
+    I404["<a href='https://github.com/flocko-motion/chatgamelab/issues/404' style='text-decoration:none;color:inherit'><b>#404</b></a> Adventure G: voice input"]:::blocked
   end
   subgraph E406["#406 Epic: guardrails for agent-written code — 0/5"]
-    I344["<a href='https://github.com/flocko-motion/chatgamelab/issues/344'><b>#344</b></a> Secure core: one place that decides what a caller may see and change"]:::blocked
-    I405["<a href='https://github.com/flocko-motion/chatgamelab/issues/405'><b>#405</b></a> Conformance tests: a protected suite the code follows, ratcheted in CI"]:::blocked
-    I394["<a href='https://github.com/flocko-motion/chatgamelab/issues/394'><b>#394</b></a> Agent guidance in docs/rules and docs/workflows; retire .windsurf"]:::ready
-    I392["<a href='https://github.com/flocko-motion/chatgamelab/issues/392'><b>#392</b></a> Review helper: check a branch against the repo's judgement rules, one rule at a time"]:::blocked
-    I393["<a href='https://github.com/flocko-motion/chatgamelab/issues/393'><b>#393</b></a> Lists in the web app: headless list objects from the API layer, tables on top"]:::blocked
+    I344["<a href='https://github.com/flocko-motion/chatgamelab/issues/344' style='text-decoration:none;color:inherit'><b>#344</b></a> Secure core: one place that decides what a caller may see and change"]:::blocked
+    I405["<a href='https://github.com/flocko-motion/chatgamelab/issues/405' style='text-decoration:none;color:inherit'><b>#405</b></a> Conformance tests: a protected suite the code follows, ratcheted in CI"]:::blocked
+    I394["<a href='https://github.com/flocko-motion/chatgamelab/issues/394' style='text-decoration:none;color:inherit'><b>#394</b></a> Agent guidance in docs/rules and docs/workflows; retire .windsurf"]:::ready
+    I392["<a href='https://github.com/flocko-motion/chatgamelab/issues/392' style='text-decoration:none;color:inherit'><b>#392</b></a> Review helper: check a branch against the repo's judgement rules, one rule at a time"]:::blocked
+    I393["<a href='https://github.com/flocko-motion/chatgamelab/issues/393' style='text-decoration:none;color:inherit'><b>#393</b></a> Lists in the web app: headless list objects from the API layer, tables on top"]:::blocked
   end
   I349 --> I350
   I350 --> I351
