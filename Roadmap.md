@@ -20,6 +20,8 @@
 - `▓▓▓▓▓▓░░░░  5/9 ` **[#341 v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)**
 - `░░░░░░░░░░  0/7 ` **[#397 Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)**
 - `░░░░░░░░░░  0/5 ` **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)**
+- `░░░░░░░░░░  0/6 ` **[#416 Epic: costs and models](https://github.com/flocko-motion/chatgamelab/issues/416)**
+- `░░░░░░░░░░  0/3 ` **[#417 Epic: engine model compatibility](https://github.com/flocko-motion/chatgamelab/issues/417)**
 
 ## Order
 
@@ -61,6 +63,19 @@ flowchart TB
     I394["<a href='https://github.com/flocko-motion/chatgamelab/issues/394' style='text-decoration:none;color:inherit'><b>#394</b></a> Agent guidance in docs/rules and docs/workflows; retire .windsurf"]:::ready
     I392["<a href='https://github.com/flocko-motion/chatgamelab/issues/392' style='text-decoration:none;color:inherit'><b>#392</b></a> Review helper: check a branch against the repo's judgement rules, one rule at a time"]:::blocked
     I393["<a href='https://github.com/flocko-motion/chatgamelab/issues/393' style='text-decoration:none;color:inherit'><b>#393</b></a> Lists in the web app: headless list objects from the API layer, tables on top"]:::blocked
+  end
+  subgraph E416["<a href='https://github.com/flocko-motion/chatgamelab/issues/416' style='text-decoration:none;color:inherit'><b>#416</b></a> Epic: costs and models — 0/6"]
+    I225["<a href='https://github.com/flocko-motion/chatgamelab/issues/225' style='text-decoration:none;color:inherit'><b>#225</b></a> Mistral Kosten<br/><small>👤 flocko-motion<br/>🏷 enhancement, Important, Feature CGL 1.1, discuss</small>"]:::ready
+    I236["<a href='https://github.com/flocko-motion/chatgamelab/issues/236' style='text-decoration:none;color:inherit'><b>#236</b></a> Kosten der Qualitätsstufen einschätzbar machen<br/><small>👤 flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I240["<a href='https://github.com/flocko-motion/chatgamelab/issues/240' style='text-decoration:none;color:inherit'><b>#240</b></a> Einfacheres Umschalten zwischen den verfügbaren Modellen<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I241["<a href='https://github.com/flocko-motion/chatgamelab/issues/241' style='text-decoration:none;color:inherit'><b>#241</b></a> Rate Limits / Budget Caps<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I275["<a href='https://github.com/flocko-motion/chatgamelab/issues/275' style='text-decoration:none;color:inherit'><b>#275</b></a> Globaler 'Freier API-Schlüssel zum Teilen'<br/><small>👤 TausendMedien, flocko-motion<br/>🏷 Nice to have, discuss</small>"]:::ready
+    I318["<a href='https://github.com/flocko-motion/chatgamelab/issues/318' style='text-decoration:none;color:inherit'><b>#318</b></a> Organisations-Einstellungen vervollständigen und anzeigen, welcher Key und welche Stufe für einen Nutzer gelten<br/><small>👤 flocko-motion<br/>🏷 Relevanz v2.x, discuss</small>"]:::ready
+  end
+  subgraph E417["<a href='https://github.com/flocko-motion/chatgamelab/issues/417' style='text-decoration:none;color:inherit'><b>#417</b></a> Epic: engine model compatibility — 0/3"]
+    I370["<a href='https://github.com/flocko-motion/chatgamelab/issues/370' style='text-decoration:none;color:inherit'><b>#370</b></a> OpenAI Modelle werden abgeschaltet<br/><small>👤 flocko-motion<br/>🏷 Relevanz v2.x</small>"]:::ready
+    I336["<a href='https://github.com/flocko-motion/chatgamelab/issues/336' style='text-decoration:none;color:inherit'><b>#336</b></a> Engine v2: IONOS AI Model Hub as a European platform for text and images<br/><small>🏷 enhancement</small>"]:::ready
+    I337["<a href='https://github.com/flocko-motion/chatgamelab/issues/337' style='text-decoration:none;color:inherit'><b>#337</b></a> Engine v2: key shares with caveats, and a bag of shares to choose from<br/><small>🏷 enhancement</small>"]:::ready
   end
   I349 --> I350
   I350 --> I351
@@ -110,8 +125,17 @@ flowchart TB
 14. [#394](https://github.com/flocko-motion/chatgamelab/issues/394) Agent guidance in docs/rules and docs/workflows; retire .windsurf
 15. [#392](https://github.com/flocko-motion/chatgamelab/issues/392) Review helper: check a branch against the repo's judgement rules, one rule at a time — after #394
 16. [#405](https://github.com/flocko-motion/chatgamelab/issues/405) Conformance tests: a protected suite the code follows, ratcheted in CI — after #350
+17. [#225](https://github.com/flocko-motion/chatgamelab/issues/225) Mistral Kosten — 👤 flocko-motion · 🏷 enhancement, Important, Feature CGL 1.1, discuss
+18. [#236](https://github.com/flocko-motion/chatgamelab/issues/236) Kosten der Qualitätsstufen einschätzbar machen — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
+19. [#240](https://github.com/flocko-motion/chatgamelab/issues/240) Einfacheres Umschalten zwischen den verfügbaren Modellen — 🏷 enhancement, Feature CGL 1.1, discuss
+20. [#241](https://github.com/flocko-motion/chatgamelab/issues/241) Rate Limits / Budget Caps — 🏷 enhancement, Feature CGL 1.1, discuss
+21. [#275](https://github.com/flocko-motion/chatgamelab/issues/275) Globaler "Freier API-Schlüssel zum Teilen" — 👤 TausendMedien, flocko-motion · 🏷 Nice to have, discuss
+22. [#318](https://github.com/flocko-motion/chatgamelab/issues/318) Organisations-Einstellungen vervollständigen und anzeigen, welcher Key und welche Stufe für einen Nutzer gelten — 👤 flocko-motion · 🏷 Relevanz v2.x, discuss
+23. [#336](https://github.com/flocko-motion/chatgamelab/issues/336) Engine v2: IONOS AI Model Hub as a European platform for text and images — 🏷 enhancement
+24. [#337](https://github.com/flocko-motion/chatgamelab/issues/337) Engine v2: key shares with caveats, and a bag of shares to choose from — 🏷 enhancement
+25. [#370](https://github.com/flocko-motion/chatgamelab/issues/370) OpenAI Modelle werden abgeschaltet — 👤 flocko-motion · 🏷 Relevanz v2.x
 
-## Backlog (55)
+## Backlog (46)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
@@ -129,12 +153,8 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#222](https://github.com/flocko-motion/chatgamelab/issues/222) KI Fehler und Image Generation Failed Fehler bei Mistral — 👤 janosbrodbeck, flocko-motion · 🏷 bug
 - [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
 - [#224](https://github.com/flocko-motion/chatgamelab/issues/224) Gast Nutzer bekommt auf dev Fehlermeldungen beim Spielen — 👤 TausendMedien, flocko-motion · 🏷 bug
-- [#225](https://github.com/flocko-motion/chatgamelab/issues/225) Mistral Kosten — 👤 flocko-motion · 🏷 enhancement, Important, Feature CGL 1.1
-- [#236](https://github.com/flocko-motion/chatgamelab/issues/236) Kosten der Qualitätsstufen einschätzbar machen — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
-- [#240](https://github.com/flocko-motion/chatgamelab/issues/240) Einfacheres Umschalten zwischen den verfügbaren Modellen — 🏷 enhancement, Feature CGL 1.1
-- [#241](https://github.com/flocko-motion/chatgamelab/issues/241) Rate Limits / Budget Caps — 🏷 enhancement, Feature CGL 1.1
 - [#244](https://github.com/flocko-motion/chatgamelab/issues/244) Antworten werden nicht immer verstanden — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#246](https://github.com/flocko-motion/chatgamelab/issues/246) Alle Workshopspiele verschwunden und wieder da — 👤 janosbrodbeck · 🏷 bug
 - [#247](https://github.com/flocko-motion/chatgamelab/issues/247) Workshop Anmeldung und Weiterarbeit erleichtern — 🏷 enhancement, Feature CGL 1.1
@@ -154,18 +174,13 @@ Open issues in no open epic: to sort into an epic, prioritise or close.
 - [#271](https://github.com/flocko-motion/chatgamelab/issues/271) Scrollbalken unsichtbar — 👤 janosbrodbeck · 🏷 Nice to have
 - [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have
 - [#274](https://github.com/flocko-motion/chatgamelab/issues/274) In den Workshopeinstellungen "auto vorlesen" aktivieren können. — 👤 TausendMedien · 🏷 Nice to have
-- [#275](https://github.com/flocko-motion/chatgamelab/issues/275) Globaler "Freier API-Schlüssel zum Teilen" — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
 - [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email
 - [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
 - [#288](https://github.com/flocko-motion/chatgamelab/issues/288) Trace: 260829113719 Progress: 1/6 : Spielsitzung konnte nicht gestartet werden. — 👤 flocko-motion · 🏷 bug
 - [#308](https://github.com/flocko-motion/chatgamelab/issues/308) Test: Öffentliche Workshop-Seite und kurze Einladungslinks — 👤 TausendMedien
-- [#318](https://github.com/flocko-motion/chatgamelab/issues/318) Organisations-Einstellungen vervollständigen und anzeigen, welcher Key und welche Stufe für einen Nutzer gelten — 👤 flocko-motion · 🏷 Relevanz v2.x
-- [#336](https://github.com/flocko-motion/chatgamelab/issues/336) Engine v2: IONOS AI Model Hub as a European platform for text and images — 🏷 enhancement
-- [#337](https://github.com/flocko-motion/chatgamelab/issues/337) Engine v2: key shares with caveats, and a bag of shares to choose from — 🏷 enhancement
 - [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
 - [#339](https://github.com/flocko-motion/chatgamelab/issues/339) Engine v2: translate a game into the player's language at session creation — 🏷 enhancement
 - [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
-- [#370](https://github.com/flocko-motion/chatgamelab/issues/370) OpenAI Modelle werden abgeschaltet — 👤 flocko-motion · 🏷 Relevanz v2.x
 - [#379](https://github.com/flocko-motion/chatgamelab/issues/379) user stats
 - [#395](https://github.com/flocko-motion/chatgamelab/issues/395) Startup work finishes before the server takes requests
 - [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
