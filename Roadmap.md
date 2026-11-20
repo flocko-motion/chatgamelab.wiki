@@ -74,7 +74,7 @@ flowchart TB
 ### How to read it
 
 - **Top to bottom is the order:** what has to happen first is higher up. There is no time scale; nothing is said about how long a step takes.
-- **An arrow** runs from an issue to one that waits for it (*blocked by* on GitHub). An issue starts only once everything pointing at it is done.
+- **An arrow** runs from an issue to one that waits for it (*blocked by* on GitHub). An issue starts only once everything pointing at it is done. Done issues leave the graph but keep their chain: if A blocks B, B is done and B blocks C, the arrow runs from A to C.
 - **A box** groups the issues of one epic; its title shows how many are done.
 - **Each card** shows the issue's number and title, then who is assigned (👤) and its labels (🏷).
 
