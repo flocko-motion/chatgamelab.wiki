@@ -16,10 +16,10 @@
 
 ## Phases
 
-- **[#197 Login](https://github.com/flocko-motion/chatgamelab/issues/197)** `▓▓▓▓▓▓▓▓▓▓` 1/1
-- **[#341 v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)** `▓▓▓▓▓▓░░░░` 5/9
-- **[#397 Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)** `░░░░░░░░░░` 0/7
-- **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)** `░░░░░░░░░░` 0/5
+- `▓▓▓▓▓▓▓▓▓▓  1/1 ` **[#197 Login](https://github.com/flocko-motion/chatgamelab/issues/197)**
+- `▓▓▓▓▓▓░░░░  5/9 ` **[#341 v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)**
+- `░░░░░░░░░░  0/7 ` **[#397 Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)**
+- `░░░░░░░░░░  0/5 ` **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)**
 
 ## Order
 
