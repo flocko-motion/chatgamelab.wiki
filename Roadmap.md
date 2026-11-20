@@ -26,6 +26,10 @@
 - `░░░░░░░░░░  0/4 ` **[#419 Epic: languages](https://github.com/flocko-motion/chatgamelab/issues/419)**
 - `░░░░░░░░░░  0/3 ` **[#421 Epic: stats and discovery](https://github.com/flocko-motion/chatgamelab/issues/421)**
 - `░░░░░░░░░░  0/5 ` **[#424 Epic: Jugendschutz](https://github.com/flocko-motion/chatgamelab/issues/424)**
+- `░░░░░░░░░░  0/2 ` **[#425 Epic: identity and admin](https://github.com/flocko-motion/chatgamelab/issues/425)**
+- `░░░░░░░░░░  0/4 ` **[#426 Epic: help and texts](https://github.com/flocko-motion/chatgamelab/issues/426)**
+- `░░░░░░░░░░  0/3 ` **[#427 Epic: game creation and play](https://github.com/flocko-motion/chatgamelab/issues/427)**
+- `░░░░░░░░░░  0/2 ` **[#428 Epic: community](https://github.com/flocko-motion/chatgamelab/issues/428)**
 
 ## Order
 
@@ -112,6 +116,25 @@ flowchart TB
     I250["<a href='https://github.com/flocko-motion/chatgamelab/issues/250' style='text-decoration:none;color:inherit'><b>#250</b></a> Jugendschutz Improvements<br/><small>👤 flocko-motion<br/>🏷 Important, discuss</small>"]:::ready
     I284["<a href='https://github.com/flocko-motion/chatgamelab/issues/284' style='text-decoration:none;color:inherit'><b>#284</b></a> Improved Datenschutz/Jugendschutz<br/><small>🏷 discuss</small>"]:::ready
   end
+  subgraph E425["<a href='https://github.com/flocko-motion/chatgamelab/issues/425' style='text-decoration:none;color:inherit'><b>#425</b></a> Epic: identity and admin — 0/2"]
+    I283["<a href='https://github.com/flocko-motion/chatgamelab/issues/283' style='text-decoration:none;color:inherit'><b>#283</b></a> Determine admin in Auth0, not from a self-declared email<br/><small>🏷 discuss</small>"]:::ready
+    I253["<a href='https://github.com/flocko-motion/chatgamelab/issues/253' style='text-decoration:none;color:inherit'><b>#253</b></a> Automatic registration of organisations<br/><small>👤 flocko-motion<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+  end
+  subgraph E426["<a href='https://github.com/flocko-motion/chatgamelab/issues/426' style='text-decoration:none;color:inherit'><b>#426</b></a> Epic: help and texts — 0/4"]
+    I196["<a href='https://github.com/flocko-motion/chatgamelab/issues/196' style='text-decoration:none;color:inherit'><b>#196</b></a> Hilfe Seiten verlinken<br/><small>👤 janosbrodbeck, TausendMedien<br/>🏷 enhancement, help wanted, discuss</small>"]:::ready
+    I273["<a href='https://github.com/flocko-motion/chatgamelab/issues/273' style='text-decoration:none;color:inherit'><b>#273</b></a> Spielbeschreibungen anpassen<br/><small>👤 TausendMedien<br/>🏷 Nice to have, discuss</small>"]:::ready
+    I249["<a href='https://github.com/flocko-motion/chatgamelab/issues/249' style='text-decoration:none;color:inherit'><b>#249</b></a> Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school).<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Important, discuss</small>"]:::ready
+    I223["<a href='https://github.com/flocko-motion/chatgamelab/issues/223' style='text-decoration:none;color:inherit'><b>#223</b></a> Audio Ausgabe API Info ergänzen<br/><small>👤 janosbrodbeck<br/>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+  end
+  subgraph E427["<a href='https://github.com/flocko-motion/chatgamelab/issues/427' style='text-decoration:none;color:inherit'><b>#427</b></a> Epic: game creation and play — 0/3"]
+    I194["<a href='https://github.com/flocko-motion/chatgamelab/issues/194' style='text-decoration:none;color:inherit'><b>#194</b></a> Voice input verbessern<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I248["<a href='https://github.com/flocko-motion/chatgamelab/issues/248' style='text-decoration:none;color:inherit'><b>#248</b></a> Alternative Game Engine Prompts editierbar machen<br/><small>🏷 enhancement, Feature CGL 1.1, discuss</small>"]:::ready
+    I340["<a href='https://github.com/flocko-motion/chatgamelab/issues/340' style='text-decoration:none;color:inherit'><b>#340</b></a> Embedding: play a game on another website<br/><small>🏷 enhancement</small>"]:::ready
+  end
+  subgraph E428["<a href='https://github.com/flocko-motion/chatgamelab/issues/428' style='text-decoration:none;color:inherit'><b>#428</b></a> Epic: community — 0/2"]
+    I208["<a href='https://github.com/flocko-motion/chatgamelab/issues/208' style='text-decoration:none;color:inherit'><b>#208</b></a> Namensnennung<br/><small>👤 janosbrodbeck, TausendMedien, flocko-motion<br/>🏷 enhancement, question, discuss</small>"]:::ready
+    I217["<a href='https://github.com/flocko-motion/chatgamelab/issues/217' style='text-decoration:none;color:inherit'><b>#217</b></a> Wie bei Scratch geteilte kommentierbar machen?<br/><small>👤 TausendMedien<br/>🏷 Nice to have, discuss</small>"]:::ready
+  end
   I349 --> I350
   I350 --> I351
   I351 --> I343
@@ -191,21 +214,21 @@ flowchart TB
 42. [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1, discuss
 43. [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
 44. [#338](https://github.com/flocko-motion/chatgamelab/issues/338) Jugendschutz: compose the rule from every level at session creation — 🏷 enhancement, discuss
+45. [#253](https://github.com/flocko-motion/chatgamelab/issues/253) Automatic registration of organisations — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
+46. [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email — 🏷 discuss
+47. [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted, discuss
+48. [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
+49. [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important, discuss
+50. [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have, discuss
+51. [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1, discuss
+52. [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1, discuss
+53. [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
+54. [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question, discuss
+55. [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have, discuss
 
-## Backlog (12)
+## Backlog (1)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#28](https://github.com/flocko-motion/chatgamelab/issues/28) Results of Games can be saved to a list — 👤 TausendMedien, flocko-motion · 🏷 Nice to have, discuss
-- [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1, discuss
-- [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted, discuss
-- [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question, discuss
-- [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have, discuss
-- [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1, discuss
-- [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1, discuss
-- [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important, discuss
-- [#253](https://github.com/flocko-motion/chatgamelab/issues/253) Automatic registration of organisations — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1, discuss
-- [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have, discuss
-- [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email — 🏷 discuss
-- [#340](https://github.com/flocko-motion/chatgamelab/issues/340) Embedding: play a game on another website — 🏷 enhancement
 
