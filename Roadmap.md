@@ -74,28 +74,6 @@ flowchart TB
   I350 --> I405
   I394 --> I392
   I349 --> I393
-  click I200 href "https://github.com/flocko-motion/chatgamelab/issues/200" _blank
-  click I345 href "https://github.com/flocko-motion/chatgamelab/issues/345" _blank
-  click I346 href "https://github.com/flocko-motion/chatgamelab/issues/346" _blank
-  click I347 href "https://github.com/flocko-motion/chatgamelab/issues/347" _blank
-  click I342 href "https://github.com/flocko-motion/chatgamelab/issues/342" _blank
-  click I348 href "https://github.com/flocko-motion/chatgamelab/issues/348" _blank
-  click I349 href "https://github.com/flocko-motion/chatgamelab/issues/349" _blank
-  click I350 href "https://github.com/flocko-motion/chatgamelab/issues/350" _blank
-  click I351 href "https://github.com/flocko-motion/chatgamelab/issues/351" _blank
-  click I343 href "https://github.com/flocko-motion/chatgamelab/issues/343" _blank
-  click I398 href "https://github.com/flocko-motion/chatgamelab/issues/398" _blank
-  click I399 href "https://github.com/flocko-motion/chatgamelab/issues/399" _blank
-  click I400 href "https://github.com/flocko-motion/chatgamelab/issues/400" _blank
-  click I401 href "https://github.com/flocko-motion/chatgamelab/issues/401" _blank
-  click I402 href "https://github.com/flocko-motion/chatgamelab/issues/402" _blank
-  click I403 href "https://github.com/flocko-motion/chatgamelab/issues/403" _blank
-  click I404 href "https://github.com/flocko-motion/chatgamelab/issues/404" _blank
-  click I344 href "https://github.com/flocko-motion/chatgamelab/issues/344" _blank
-  click I405 href "https://github.com/flocko-motion/chatgamelab/issues/405" _blank
-  click I394 href "https://github.com/flocko-motion/chatgamelab/issues/394" _blank
-  click I392 href "https://github.com/flocko-motion/chatgamelab/issues/392" _blank
-  click I393 href "https://github.com/flocko-motion/chatgamelab/issues/393" _blank
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
