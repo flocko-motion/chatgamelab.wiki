@@ -28,18 +28,15 @@ Top to bottom: what comes first. No scale, only order.
 ```mermaid
 flowchart TB
   subgraph E197["#197 Login — 1/1"]
-    I200["<b>#200</b> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
+    D197["✓ #200 Login Alert"]:::done
   end
   subgraph E341["#341 v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
-    I345["<b>#345</b> schemaf port 6a: layout"]:::done
-    I346["<b>#346</b> schemaf port 6b: database"]:::done
-    I347["<b>#347</b> schemaf port 6c: auth"]:::done
-    I348["<b>#348</b> schemaf port 6d: endpoints"]:::done
+    D341["✓ #345 schemaf port 6a: layout<br/>✓ #346 schemaf port 6b: database<br/>✓ #347 schemaf port 6c: auth<br/>✓ #342 Native session cookie replaces the play cookie<br/>✓ #348 schemaf port 6d: endpoints"]:::done
     I349["<b>#349</b> schemaf port 6e: web app"]:::ready
     I350["<b>#350</b> schemaf port 6f: tests"]:::blocked
     I351["<b>#351</b> schemaf port 6g: deployment"]:::blocked
-    I342["<b>#342</b> Native session cookie replaces the play cookie"]:::done
     I343["<b>#343</b> Migration tool: move a v1 database into v2"]:::blocked
+    D341 ~~~ I349
   end
   subgraph E397["#397 Epic: Adventure on real blocks — 0/7"]
     I398["<b>#398</b> Adventure A: a ToolCall block for rephrase"]:::ready
@@ -85,7 +82,7 @@ flowchart TB
 |---|---|
 | 🟩 green | **ready**: open, and nothing it waits for is still open; can be started now |
 | 🟥 pale red | **blocked**: open, but waiting for at least one open issue |
-| ⬜ grey | **done**: closed |
+| ⬜ grey | **done**: closed; the done issues of an epic share one card at its top |
 
 ## Order as a list
 
