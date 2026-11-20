@@ -18,7 +18,6 @@
 
 ## Phases
 
-- `▓▓▓▓▓▓▓▓▓▓  1/1 ` **[#197 Login](https://github.com/flocko-motion/chatgamelab/issues/197)**
 - `▓▓▓▓▓░░░░░  5/10` **[#341 v2: run the platform on schemaf, starting with identity providers in schemaf](https://github.com/flocko-motion/chatgamelab/issues/341)**
 - `░░░░░░░░░░  0/7 ` **[#397 Epic: Adventure on real blocks](https://github.com/flocko-motion/chatgamelab/issues/397)**
 - `░░░░░░░░░░  0/5 ` **[#406 Epic: guardrails for agent-written code](https://github.com/flocko-motion/chatgamelab/issues/406)**
@@ -39,7 +38,6 @@ Top to bottom: what comes first. No scale, only order. First the epics, then eac
 
 ```mermaid
 flowchart TB
-  E197["<a href='https://github.com/flocko-motion/chatgamelab/issues/197' style='text-decoration:none;color:inherit'><b>#197</b></a> Login<br/><small>1/1 done</small>"]:::done
   E341["<a href='https://github.com/flocko-motion/chatgamelab/issues/341' style='text-decoration:none;color:inherit'><b>#341</b></a> v2: run the platform on schemaf, starting with identity providers in schemaf<br/><small>5/10 done</small>"]:::ready
   E397["<a href='https://github.com/flocko-motion/chatgamelab/issues/397' style='text-decoration:none;color:inherit'><b>#397</b></a> Epic: Adventure on real blocks<br/><small>0/7 done</small>"]:::blocked
   E406["<a href='https://github.com/flocko-motion/chatgamelab/issues/406' style='text-decoration:none;color:inherit'><b>#406</b></a> Epic: guardrails for agent-written code<br/><small>0/5 done</small>"]:::ready
@@ -54,17 +52,6 @@ flowchart TB
   E427["<a href='https://github.com/flocko-motion/chatgamelab/issues/427' style='text-decoration:none;color:inherit'><b>#427</b></a> Epic: game creation and play<br/><small>0/4 done</small>"]:::ready
   E428["<a href='https://github.com/flocko-motion/chatgamelab/issues/428' style='text-decoration:none;color:inherit'><b>#428</b></a> Epic: community<br/><small>0/2 done</small>"]:::ready
   E341 --> E397
-  classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
-  classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
-  classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
-  classDef ext fill:#ffffff,color:#666666,stroke:#999999,stroke-dasharray:4 3
-```
-
-### [#197](https://github.com/flocko-motion/chatgamelab/issues/197) Login — 1/1
-
-```mermaid
-flowchart TB
-  I200["<a href='https://github.com/flocko-motion/chatgamelab/issues/200' style='text-decoration:none;color:inherit'><b>#200</b></a> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
   classDef done fill:#e6e6e6,color:#8a8a8a,stroke:#c8c8c8
   classDef ready fill:#d8f5d8,color:#1f3d1f,stroke:#4caf50
   classDef blocked fill:#fbe3e3,color:#5c2a2a,stroke:#d98c8c
