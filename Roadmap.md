@@ -27,10 +27,10 @@ Top to bottom: what comes first. No scale, only order.
 
 ```mermaid
 flowchart TB
-  subgraph E197["#197 Login — 1/1"]
+  subgraph E197["<a href='https://github.com/flocko-motion/chatgamelab/issues/197' style='text-decoration:none;color:inherit'><b>#197</b></a> Login — 1/1"]
     I200["<a href='https://github.com/flocko-motion/chatgamelab/issues/200' style='text-decoration:none;color:inherit'><b>#200</b></a> Login Alert<br/><small>👤 flocko-motion<br/>🏷 bug</small>"]:::done
   end
-  subgraph E341["#341 v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
+  subgraph E341["<a href='https://github.com/flocko-motion/chatgamelab/issues/341' style='text-decoration:none;color:inherit'><b>#341</b></a> v2: run the platform on schemaf, starting with identity providers in schemaf — 5/9"]
     I345["<a href='https://github.com/flocko-motion/chatgamelab/issues/345' style='text-decoration:none;color:inherit'><b>#345</b></a> schemaf port 6a: layout"]:::done
     I346["<a href='https://github.com/flocko-motion/chatgamelab/issues/346' style='text-decoration:none;color:inherit'><b>#346</b></a> schemaf port 6b: database"]:::done
     I347["<a href='https://github.com/flocko-motion/chatgamelab/issues/347' style='text-decoration:none;color:inherit'><b>#347</b></a> schemaf port 6c: auth"]:::done
@@ -46,7 +46,7 @@ flowchart TB
     I342 ~~~ I349
     I348 ~~~ I349
   end
-  subgraph E397["#397 Epic: Adventure on real blocks — 0/7"]
+  subgraph E397["<a href='https://github.com/flocko-motion/chatgamelab/issues/397' style='text-decoration:none;color:inherit'><b>#397</b></a> Epic: Adventure on real blocks — 0/7"]
     I398["<a href='https://github.com/flocko-motion/chatgamelab/issues/398' style='text-decoration:none;color:inherit'><b>#398</b></a> Adventure A: a ToolCall block for rephrase"]:::ready
     I399["<a href='https://github.com/flocko-motion/chatgamelab/issues/399' style='text-decoration:none;color:inherit'><b>#399</b></a> Adventure B: a threaded conversation on the story model"]:::ready
     I400["<a href='https://github.com/flocko-motion/chatgamelab/issues/400' style='text-decoration:none;color:inherit'><b>#400</b></a> Adventure C: Outline's structured result"]:::blocked
@@ -55,7 +55,7 @@ flowchart TB
     I403["<a href='https://github.com/flocko-motion/chatgamelab/issues/403' style='text-decoration:none;color:inherit'><b>#403</b></a> Adventure F: narration"]:::ready
     I404["<a href='https://github.com/flocko-motion/chatgamelab/issues/404' style='text-decoration:none;color:inherit'><b>#404</b></a> Adventure G: voice input"]:::blocked
   end
-  subgraph E406["#406 Epic: guardrails for agent-written code — 0/5"]
+  subgraph E406["<a href='https://github.com/flocko-motion/chatgamelab/issues/406' style='text-decoration:none;color:inherit'><b>#406</b></a> Epic: guardrails for agent-written code — 0/5"]
     I344["<a href='https://github.com/flocko-motion/chatgamelab/issues/344' style='text-decoration:none;color:inherit'><b>#344</b></a> Secure core: one place that decides what a caller may see and change"]:::blocked
     I405["<a href='https://github.com/flocko-motion/chatgamelab/issues/405' style='text-decoration:none;color:inherit'><b>#405</b></a> Conformance tests: a protected suite the code follows, ratcheted in CI"]:::blocked
     I394["<a href='https://github.com/flocko-motion/chatgamelab/issues/394' style='text-decoration:none;color:inherit'><b>#394</b></a> Agent guidance in docs/rules and docs/workflows; retire .windsurf"]:::ready
