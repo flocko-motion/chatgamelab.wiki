@@ -367,5 +367,5 @@ flowchart TB
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#431](https://github.com/flocko-motion/chatgamelab/issues/431) Engine routes as typed endpoints in OpenAPI
-- [#432](https://github.com/flocko-motion/chatgamelab/issues/432) Epic: v2 infrastructure ready
+- [#432](https://github.com/flocko-motion/chatgamelab/issues/432) Milestone: v2 infrastructure ready
 
