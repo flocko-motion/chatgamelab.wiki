@@ -168,31 +168,24 @@ flowchart TB
 35. [#396](https://github.com/flocko-motion/chatgamelab/issues/396) Right-to-left languages: Arabic, Farsi and Pashto render in a left-to-right layout
 36. [#407](https://github.com/flocko-motion/chatgamelab/issues/407) Playback-engine: no hardcoded English — after #398
 
-## Backlog (27)
+## Backlog (20)
 
 Open issues in no open epic: to sort into an epic, prioritise or close.
 
 - [#28](https://github.com/flocko-motion/chatgamelab/issues/28) Results of Games can be saved to a list — 👤 TausendMedien, flocko-motion · 🏷 Nice to have
-- [#193](https://github.com/flocko-motion/chatgamelab/issues/193) "Game Not Found" Error — 👤 janosbrodbeck · 🏷 bug
 - [#194](https://github.com/flocko-motion/chatgamelab/issues/194) Voice input verbessern — 🏷 enhancement, Feature CGL 1.1
 - [#196](https://github.com/flocko-motion/chatgamelab/issues/196) Hilfe Seiten verlinken — 👤 janosbrodbeck, TausendMedien · 🏷 enhancement, help wanted
 - [#208](https://github.com/flocko-motion/chatgamelab/issues/208) Namensnennung — 👤 janosbrodbeck, TausendMedien, flocko-motion · 🏷 enhancement, question
 - [#217](https://github.com/flocko-motion/chatgamelab/issues/217) Wie bei Scratch geteilte kommentierbar machen? — 👤 TausendMedien · 🏷 Nice to have
-- [#221](https://github.com/flocko-motion/chatgamelab/issues/221) Frontend Anpassungen und Fehler — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
 - [#223](https://github.com/flocko-motion/chatgamelab/issues/223) Audio Ausgabe API Info ergänzen — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
 - [#237](https://github.com/flocko-motion/chatgamelab/issues/237) Statistiken verbessern — 👤 janosbrodbeck, flocko-motion · 🏷 enhancement, Feature CGL 1.1
 - [#239](https://github.com/flocko-motion/chatgamelab/issues/239) Sortierbare Liste der öffentlichen Spiele ohne Login verfügbar machen. — 👤 janosbrodbeck · 🏷 enhancement, Feature CGL 1.1
-- [#246](https://github.com/flocko-motion/chatgamelab/issues/246) Alle Workshopspiele verschwunden und wieder da — 👤 janosbrodbeck · 🏷 bug
 - [#248](https://github.com/flocko-motion/chatgamelab/issues/248) Alternative Game Engine Prompts editierbar machen — 🏷 enhancement, Feature CGL 1.1
 - [#249](https://github.com/flocko-motion/chatgamelab/issues/249) Vorschau Infos auf dev.chatgamelab.eu aktualisieren (GPT4 is old school). — 👤 janosbrodbeck · 🏷 enhancement, Important
 - [#250](https://github.com/flocko-motion/chatgamelab/issues/250) Jugendschutz Improvements — 👤 flocko-motion · 🏷 Important, discuss
-- [#252](https://github.com/flocko-motion/chatgamelab/issues/252) Meist/wenigsgespielt Sortierung funktioniert nicht — 👤 janosbrodbeck · 🏷 bug
 - [#253](https://github.com/flocko-motion/chatgamelab/issues/253) Automatic registration of organisations — 👤 flocko-motion · 🏷 enhancement, Feature CGL 1.1
-- [#254](https://github.com/flocko-motion/chatgamelab/issues/254) stale cookie -> broken website — 👤 janosbrodbeck · 🏷 bug
-- [#255](https://github.com/flocko-motion/chatgamelab/issues/255) invalid state for user ulrich tausend admin
 - [#263](https://github.com/flocko-motion/chatgamelab/issues/263) Jugendschutz System + weitere Einschränkungen — 🏷 Feature CGL 1.1, discuss
 - [#264](https://github.com/flocko-motion/chatgamelab/issues/264) Textlänge anpassbar machen — 🏷 Feature CGL 1.1
-- [#271](https://github.com/flocko-motion/chatgamelab/issues/271) Scrollbalken unsichtbar — 👤 janosbrodbeck · 🏷 Nice to have
 - [#273](https://github.com/flocko-motion/chatgamelab/issues/273) Spielbeschreibungen anpassen — 👤 TausendMedien · 🏷 Nice to have
 - [#283](https://github.com/flocko-motion/chatgamelab/issues/283) Determine admin in Auth0, not from a self-declared email
 - [#284](https://github.com/flocko-motion/chatgamelab/issues/284) Improved Datenschutz/Jugendschutz — 🏷 discuss
